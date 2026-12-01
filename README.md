@@ -98,6 +98,7 @@
 | [0905-sort-array-by-parity](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0905-sort-array-by-parity) |
 | [0908-smallest-range-i](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0908-smallest-range-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0922-sort-array-by-parity-ii) |
+| [0929-unique-email-addresses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0929-unique-email-addresses) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -115,6 +116,7 @@
 | [0804-unique-morse-code-words](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0804-unique-morse-code-words) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0888-fair-candy-swap) |
+| [0929-unique-email-addresses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0929-unique-email-addresses) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Prime Factorization
@@ -190,6 +192,7 @@
 | [0884-uncommon-words-from-two-sentences](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0917-reverse-only-letters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0925-long-pressed-name) |
+| [0929-unique-email-addresses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0929-unique-email-addresses) |
 ## Recursion
 |  |
 | ------- |
