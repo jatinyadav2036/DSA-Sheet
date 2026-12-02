@@ -398,6 +398,7 @@
 | [0303-range-sum-query-immutable](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0706-design-hashmap) |
+| [0933-number-of-recent-calls](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0933-number-of-recent-calls) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -463,4 +464,12 @@
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0812-largest-triangle-area) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
