@@ -99,6 +99,7 @@
 | [0908-smallest-range-i](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0908-smallest-range-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0922-sort-array-by-parity-ii) |
 | [0929-unique-email-addresses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0929-unique-email-addresses) |
+| [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -160,6 +161,7 @@
 | [0917-reverse-only-letters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0922-sort-array-by-parity-ii) |
 | [0925-long-pressed-name](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0925-long-pressed-name) |
+| [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
 ## String
 |  |
 | ------- |
@@ -193,6 +195,7 @@
 | [0917-reverse-only-letters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0929-unique-email-addresses) |
+| [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
 ## Recursion
 |  |
 | ------- |
@@ -440,6 +443,7 @@
 | [0055-jump-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0055-jump-game) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0680-valid-palindrome-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0680-valid-palindrome-ii) |
+| [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
 ## Newton's Method
 |  |
 | ------- |
