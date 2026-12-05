@@ -100,6 +100,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0922-sort-array-by-parity-ii) |
 | [0929-unique-email-addresses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0929-unique-email-addresses) |
 | [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
+| [0944-delete-columns-to-make-sorted](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0944-delete-columns-to-make-sorted) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -196,6 +197,7 @@
 | [0925-long-pressed-name](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0929-unique-email-addresses) |
 | [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
+| [0944-delete-columns-to-make-sorted](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0944-delete-columns-to-make-sorted) |
 ## Recursion
 |  |
 | ------- |
@@ -480,4 +482,8 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0933-number-of-recent-calls) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0944-delete-columns-to-make-sorted](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0944-delete-columns-to-make-sorted) |
 <!---LeetCode Topics End-->
