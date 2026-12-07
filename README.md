@@ -102,6 +102,7 @@
 | [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
 | [0944-delete-columns-to-make-sorted](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0944-delete-columns-to-make-sorted) |
 | [0953-verifying-an-alien-dictionary](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0953-verifying-an-alien-dictionary) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -121,6 +122,7 @@
 | [0888-fair-candy-swap](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0888-fair-candy-swap) |
 | [0929-unique-email-addresses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0929-unique-email-addresses) |
 | [0953-verifying-an-alien-dictionary](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0953-verifying-an-alien-dictionary) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Prime Factorization
@@ -489,4 +491,8 @@
 |  |
 | ------- |
 | [0944-delete-columns-to-make-sorted](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0944-delete-columns-to-make-sorted) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0961-n-repeated-element-in-size-2n-array) |
 <!---LeetCode Topics End-->
