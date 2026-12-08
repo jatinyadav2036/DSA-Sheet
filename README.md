@@ -28,6 +28,7 @@
 | [0883-projection-area-of-3d-shapes](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0892-surface-area-of-3d-shapes) |
 | [0908-smallest-range-i](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0908-smallest-range-i) |
+| [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 | [1492-the-kth-factor-of-n](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1492-the-kth-factor-of-n) |
 | [1922-count-good-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1922-count-good-numbers) |
 | [2427-number-of-common-factors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2427-number-of-common-factors) |
@@ -103,6 +104,7 @@
 | [0944-delete-columns-to-make-sorted](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0944-delete-columns-to-make-sorted) |
 | [0953-verifying-an-alien-dictionary](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0953-verifying-an-alien-dictionary) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -284,10 +286,12 @@
 | [0888-fair-candy-swap](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0922-sort-array-by-parity-ii) |
+| [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 ## Quicksort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0075-sort-colors) |
+| [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -455,6 +459,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0680-valid-palindrome-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
+| [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 ## Newton's Method
 |  |
 | ------- |
@@ -483,6 +488,7 @@
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0812-largest-triangle-area) |
+| [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 ## Queue
 |  |
 | ------- |
