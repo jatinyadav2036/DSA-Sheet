@@ -29,6 +29,7 @@
 | [0892-surface-area-of-3d-shapes](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0892-surface-area-of-3d-shapes) |
 | [0908-smallest-range-i](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0908-smallest-range-i) |
 | [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
+| [0989-add-to-array-form-of-integer](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0989-add-to-array-form-of-integer) |
 | [1492-the-kth-factor-of-n](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1492-the-kth-factor-of-n) |
 | [1922-count-good-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1922-count-good-numbers) |
 | [2427-number-of-common-factors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2427-number-of-common-factors) |
@@ -105,6 +106,7 @@
 | [0953-verifying-an-alien-dictionary](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0953-verifying-an-alien-dictionary) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
+| [0989-add-to-array-form-of-integer](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0989-add-to-array-form-of-integer) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
