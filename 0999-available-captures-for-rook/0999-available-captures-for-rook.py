@@ -1,0 +1,43 @@
+
+class Solution(object):
+    def numRookCaptures(self, board):
+        """
+        :type board: List[List[str]]
+        :rtype: int
+        """
+
+        # Find the rook's position
+        for i in range(8):
+            for j in range(8):
+                if board[i][j] == 'R':
+                    row, col = i, j
+
+        count = 0
+
+        # Four directions: up, down, left, right
+        directions = [
+            (-1, 0),
+            (1, 0),
+            (0, -1),
+            (0, 1)
+        ]
+
+        for dr, dc in directions:
+            r, c = row + dr, col + dc
+
+            while 0 <= r < 8 and 0 <= c < 8:
+
+                # Bishop blocks the rook
+                if board[r][c] == 'B':
+                    break
+
+                # Pawn is captured
+                if board[r][c] == 'p':
+                    count += 1
+                    break
+
+                # Move to the next square
+                r += dr
+                c += dc
+
+        return count
