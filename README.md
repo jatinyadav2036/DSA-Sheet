@@ -110,6 +110,7 @@
 | [0997-find-the-town-judge](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0997-find-the-town-judge) |
 | [0999-available-captures-for-rook](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0999-available-captures-for-rook) |
 | [1002-find-common-characters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1002-find-common-characters) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -296,6 +297,7 @@
 | [0905-sort-array-by-parity](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## Quicksort
 |  |
 | ------- |
@@ -473,6 +475,7 @@
 | [0680-valid-palindrome-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## Newton's Method
 |  |
 | ------- |
