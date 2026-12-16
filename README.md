@@ -236,6 +236,7 @@
 | [0338-counting-bits](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0338-counting-bits) |
 | [0832-flipping-an-image](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0868-binary-gap) |
+| [1009-complement-of-base-10-integer](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1009-complement-of-base-10-integer) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Simulation
 |  |
