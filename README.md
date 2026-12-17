@@ -111,6 +111,7 @@
 | [0999-available-captures-for-rook](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0999-available-captures-for-rook) |
 | [1002-find-common-characters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1002-find-common-characters) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1018-binary-prefix-divisible-by-5) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -237,6 +238,7 @@
 | [0832-flipping-an-image](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0868-binary-gap) |
 | [1009-complement-of-base-10-integer](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1009-complement-of-base-10-integer) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1018-binary-prefix-divisible-by-5) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Simulation
 |  |
