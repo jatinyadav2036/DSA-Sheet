@@ -215,6 +215,7 @@
 | [0944-delete-columns-to-make-sorted](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0944-delete-columns-to-make-sorted) |
 | [0953-verifying-an-alien-dictionary](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0953-verifying-an-alien-dictionary) |
 | [1002-find-common-characters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1002-find-common-characters) |
+| [1021-remove-outermost-parentheses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1021-remove-outermost-parentheses) |
 ## Recursion
 |  |
 | ------- |
@@ -343,6 +344,7 @@
 | [0394-decode-string](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0394-decode-string) |
 | [0844-backspace-string-compare](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0844-backspace-string-compare) |
 | [0897-increasing-order-search-tree](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0897-increasing-order-search-tree) |
+| [1021-remove-outermost-parentheses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1021-remove-outermost-parentheses) |
 ## Tree
 |  |
 | ------- |
@@ -529,4 +531,8 @@
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0997-find-the-town-judge) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
