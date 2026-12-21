@@ -363,6 +363,7 @@
 | [0938-range-sum-of-bst](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0965-univalued-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0993-cousins-in-binary-tree) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -381,6 +382,7 @@
 | [0938-range-sum-of-bst](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0965-univalued-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0993-cousins-in-binary-tree) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Binary Tree
 |  |
 | ------- |
@@ -399,6 +401,7 @@
 | [0938-range-sum-of-bst](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0965-univalued-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0993-cousins-in-binary-tree) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Breadth-First Search
 |  |
 | ------- |
