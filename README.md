@@ -30,6 +30,7 @@
 | [0908-smallest-range-i](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0908-smallest-range-i) |
 | [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0989-add-to-array-form-of-integer) |
+| [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
 | [1492-the-kth-factor-of-n](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1492-the-kth-factor-of-n) |
 | [1922-count-good-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1922-count-good-numbers) |
 | [2427-number-of-common-factors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2427-number-of-common-factors) |
@@ -282,6 +283,7 @@
 | [0392-is-subsequence](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0746-min-cost-climbing-stairs) |
+| [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
 ## Memoization
 |  |
 | ------- |
@@ -456,6 +458,7 @@
 |  |
 | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0375-guess-number-higher-or-lower-ii) |
+| [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -538,4 +541,12 @@
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1021-remove-outermost-parentheses) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
