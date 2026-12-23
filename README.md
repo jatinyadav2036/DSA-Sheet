@@ -115,6 +115,7 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
+| [1046-last-stone-weight](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1046-last-stone-weight) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -554,4 +555,8 @@
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
