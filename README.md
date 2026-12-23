@@ -31,6 +31,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0989-add-to-array-form-of-integer) |
 | [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
+| [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
 | [1492-the-kth-factor-of-n](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1492-the-kth-factor-of-n) |
 | [1922-count-good-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1922-count-good-numbers) |
 | [2427-number-of-common-factors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2427-number-of-common-factors) |
@@ -113,6 +114,7 @@
 | [1002-find-common-characters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1002-find-common-characters) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -304,6 +306,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
 ## Quicksort
 |  |
 | ------- |
@@ -505,6 +508,7 @@
 | [0883-projection-area-of-3d-shapes](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0892-surface-area-of-3d-shapes) |
 | [0999-available-captures-for-rook](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0999-available-captures-for-rook) |
+| [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
 ## Geometry
 |  |
 | ------- |
@@ -512,6 +516,7 @@
 | [0836-rectangle-overlap](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0892-surface-area-of-3d-shapes) |
+| [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
 ## Polygons
 |  |
 | ------- |
