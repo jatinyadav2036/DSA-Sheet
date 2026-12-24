@@ -220,6 +220,7 @@
 | [0953-verifying-an-alien-dictionary](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0953-verifying-an-alien-dictionary) |
 | [1002-find-common-characters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Recursion
 |  |
 | ------- |
@@ -351,6 +352,7 @@
 | [0844-backspace-string-compare](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0844-backspace-string-compare) |
 | [0897-increasing-order-search-tree](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0897-increasing-order-search-tree) |
 | [1021-remove-outermost-parentheses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Tree
 |  |
 | ------- |
