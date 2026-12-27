@@ -32,6 +32,7 @@
 | [0989-add-to-array-form-of-integer](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0989-add-to-array-form-of-integer) |
 | [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
 | [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1492-the-kth-factor-of-n](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1492-the-kth-factor-of-n) |
 | [1922-count-good-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1922-count-good-numbers) |
 | [2427-number-of-common-factors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2427-number-of-common-factors) |
@@ -52,11 +53,13 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2427-number-of-common-factors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2427-number-of-common-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2427-number-of-common-factors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2427-number-of-common-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Array
@@ -222,6 +225,7 @@
 | [1002-find-common-characters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Recursion
 |  |
 | ------- |
