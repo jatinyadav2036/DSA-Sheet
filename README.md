@@ -33,6 +33,7 @@
 | [1025-divisor-game](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1025-divisor-game) |
 | [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1103-distribute-candies-to-people](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1103-distribute-candies-to-people) |
 | [1492-the-kth-factor-of-n](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1492-the-kth-factor-of-n) |
 | [1922-count-good-numbers](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1922-count-good-numbers) |
 | [2427-number-of-common-factors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2427-number-of-common-factors) |
@@ -262,6 +263,7 @@
 | [0844-backspace-string-compare](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0867-transpose-matrix) |
 | [0999-available-captures-for-rook](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0999-available-captures-for-rook) |
+| [1103-distribute-candies-to-people](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1103-distribute-candies-to-people) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Binary Search
 |  |
