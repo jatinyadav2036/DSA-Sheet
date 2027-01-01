@@ -122,6 +122,7 @@
 | [1046-last-stone-weight](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1089-duplicate-zeros) |
+| [1122-relative-sort-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1122-relative-sort-array) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -144,6 +145,7 @@
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0997-find-the-town-judge](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0997-find-the-town-judge) |
 | [1002-find-common-characters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1002-find-common-characters) |
+| [1122-relative-sort-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1122-relative-sort-array) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Prime Factorization
@@ -321,16 +323,19 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1030-matrix-cells-in-distance-order](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1030-matrix-cells-in-distance-order) |
 | [1051-height-checker](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1122-relative-sort-array) |
 ## Quicksort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0075-sort-colors) |
 | [0976-largest-perimeter-triangle](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0976-largest-perimeter-triangle) |
+| [1122-relative-sort-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1122-relative-sort-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -578,4 +583,5 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
