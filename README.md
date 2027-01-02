@@ -123,6 +123,7 @@
 | [1051-height-checker](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1122-relative-sort-array) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Hash Table
@@ -146,6 +147,7 @@
 | [0997-find-the-town-judge](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0997-find-the-town-judge) |
 | [1002-find-common-characters](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1002-find-common-characters) |
 | [1122-relative-sort-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1122-relative-sort-array) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Prime Factorization
@@ -502,6 +504,7 @@
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0594-longest-harmonious-subsequence) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/jatinyadav2036/DSA-Sheet/tree/master/1128-number-of-equivalent-domino-pairs) |
 ## Greedy
 |  |
 | ------- |
